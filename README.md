@@ -4,7 +4,7 @@
 
 Rather than simply imitating old glitches, each bug is researched from its original snapshot behavior, documented, tested, and carefully reimplemented for modern Minecraft.
 
-The main development target is **Minecraft Java Edition 26.2**, using **Java 25**. A separate branch is maintained for **Minecraft Java Edition 1.21.11**, using **Java 21**. Compatibility with other Minecraft versions is not guaranteed because updates can change internal classes, methods, mappings, Fabric APIs, networking behavior, or Mixin targets.
+The current development target is **Minecraft Java Edition 26.4**, using **Java 25**. The Minecraft 26.4 build is being prepared as Legacy Bugs **1.4.0** and has been tested in singleplayer and on a Fabric dedicated server. The previously published Legacy Bugs **1.3.0** release targets Minecraft Java Edition **26.3**. A separate branch is maintained for **Minecraft Java Edition 1.21.11**, using **Java 21**. Compatibility with other Minecraft versions is not guaranteed because updates can change internal classes, methods, mappings, Fabric APIs, networking behavior, or Mixin targets.
 
 ## Historical Bug Demonstrations
 
@@ -35,7 +35,7 @@ This bug was introduced during the Item Data Components refactoring in snapshot 
 
 ### LB-002 — MC-271398 Crafting Result Bug
 
-**Original snapshot:** 24w18a
+**Original snapshot:** 24w18a\
 **Status:** Implemented / Tested
 
 This bug restores the crafting-remainder behavior found in snapshot 24w18a. When a recipe is positioned away from the top-left corner of the crafting grid, remaining items can be returned to the wrong crafting-grid position.
@@ -140,7 +140,7 @@ On dedicated servers, Legacy Bugs commands are restricted to operators / moderat
 
 ## Multiplayer and Server Behavior
 
-Legacy Bugs has been tested on a Fabric dedicated server running **Minecraft Java Edition 26.2**.
+Legacy Bugs **1.4.0** has been tested on a Fabric dedicated server running **Minecraft Java Edition 26.4**.
 
 Confirmed server behavior:
 
@@ -152,12 +152,20 @@ Confirmed server behavior:
 
 ## Version Compatibility
 
-The current `main` branch targets:
+The Minecraft 26.4 development build is being prepared as Legacy Bugs **1.4.0** and targets:
 
-- **Minecraft Java Edition:** 26.2
+- **Minecraft Java Edition:** 26.4
 - **Java Runtime:** Java 25
-- **Fabric Loader:** 0.19.3
-- **Fabric API:** 0.157.0+26.2
+- **Fabric Loader:** 0.20.1
+- **Fabric API:** 0.169.4+26.4
+- **Optional Mod Menu:** 22.0.0-rc.1
+
+The previously published Legacy Bugs **1.3.0** release targets:
+
+- **Minecraft Java Edition:** 26.3
+- **Java Runtime:** Java 25
+- **Fabric Loader:** 0.19.5
+- **Fabric API:** 0.160.6+26.3
 
 A separate branch, `version/1.21.11`, is maintained for:
 
@@ -178,12 +186,14 @@ Some restored behaviors may be considered unfair, unintended, or unwanted on mul
 
 This project is not intended to be a cheat mod, hacked client, or general-purpose exploit tool. Its purpose is to document and reproduce selected historical Minecraft bugs for learning, preservation, and controlled experimentation.
 
-## Requirements — Main Branch (Minecraft 26.2)
+## Requirements — Minecraft 26.4 (Legacy Bugs 1.4.0)
 
 - **Minecraft Edition:** Java Edition
-- **Minecraft Version:** 26.2
+- **Minecraft Version:** 26.4
+- **Mod Version:** 1.4.0
 - **Java Runtime:** Java 25
-- **Mod Loader:** Fabric Loader 0.19.3
-- **Required Library:** Fabric API 0.157.0+26.2
+- **Mod Loader:** Fabric Loader 0.20.1
+- **Required Library:** Fabric API 0.169.4+26.4
+- **Optional Mod:** Mod Menu 22.0.0-rc.1
 
-For Minecraft 1.21.11, use the JAR built for the separate `version/1.21.11` branch and its corresponding requirements.
+For Minecraft 26.3, use the previously published Legacy Bugs 1.3.0 release. For Minecraft 1.21.11, use the JAR built for the separate `version/1.21.11` branch and its corresponding requirements.
