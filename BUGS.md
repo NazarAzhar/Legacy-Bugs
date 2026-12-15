@@ -1,21 +1,21 @@
 ## LB-001
 
-**Name**  
+**Name**\
 Grindstone Enchantment Merge Bug
 
-**Minecraft Version**  
+**Minecraft Version**\
 24w11a
 
-**Target Mod Version**  
-Minecraft 1.21.6 / 26.1.2
+**Target Mod Version**\
+Minecraft 26.4 / Legacy Bugs 1.4.0
 
-**Mojang Issue**  
+**Mojang Issue**\
 None (internal fix during Item Data Components refactoring)
 
-**Status**  
-🟢 Implemented / Testing
+**Status**\
+🟢 Implemented / Tested on Minecraft 26.4
 
-**Description**  
+**Description**\
 A grindstone bug introduced during the Item Data Components refactoring in snapshot 24w11a.
 
 The bug causes enchantments from the second grindstone input item to be copied into the first input item under specific conditions. This makes the top input slot become an illegal merged enchanted item.
@@ -146,6 +146,14 @@ Note:
 - This confirms that the top input item receives merged enchantments.
 - The grindstone output still follows normal durability repair behavior.
 
+**Minecraft 26.4 Validation**
+
+Legacy Bugs 1.4.0 was tested on Minecraft Java Edition 26.4.
+
+- Tested in singleplayer.
+- Tested on a Fabric dedicated server.
+- The tested mod functionality worked correctly in both environments.
+
 **Progress**
 
 - [x] Project setup
@@ -161,34 +169,36 @@ Note:
 - [x] Test bow Mending + Infinity conflict case
 - [x] Test durability behavior
 - [x] Clean debug logs before release
+- [x] Validate mod functionality on Minecraft 26.4 singleplayer
+- [x] Validate mod functionality on Minecraft 26.4 dedicated server
 
 ---
 
 ## LB-002
 
-**Name**  
+**Name**\
 MC-271398 Crafting Result Bug
 
-**Minecraft Version**  
+**Minecraft Version**\
 24w18a
 
-**Target Mod Version**  
-Minecraft 1.21.6 / 26.1.2
+**Target Mod Version**\
+Minecraft 26.4 / Legacy Bugs 1.4.0
 
-**Mojang Issue**  
+**Mojang Issue**\
 MC-271398
 
-**Status**  
-🟢 Implemented / Testing
+**Status**\
+🟢 Implemented / Tested on Minecraft 26.4
 
-**Description**  
+**Description**\
 A crafting result handling bug observed in snapshot 24w18a.
 
 The bug is related to how the crafting result slot handles remaining items after a crafted item is taken.
 
 In 24w18a, remaining items from a crafting recipe can be returned to the wrong crafting grid position when the recipe is placed away from the top-left corner of the grid.
 
-The research target is to reproduce the original 24w18a behavior as accurately as possible in Minecraft 1.21.6 / 26.1.2.
+The original research and implementation work compared the 24w18a behavior with Minecraft 1.21.6 / 26.1.2. The current Legacy Bugs release target is Minecraft 26.4.
 
 Unlike LB-001, this bug involves crafting result slot logic instead of grindstone logic.
 
@@ -290,6 +300,14 @@ Result:
 
 - Passed
 
+**Minecraft 26.4 Validation**
+
+Legacy Bugs 1.4.0 was tested on Minecraft Java Edition 26.4.
+
+- Tested in singleplayer.
+- Tested on a Fabric dedicated server.
+- The tested mod functionality worked correctly in both environments.
+
 **Progress**
 
 - [x] Create LB-002 documentation section
@@ -301,3 +319,5 @@ Result:
 - [x] Implement mixin
 - [x] Test in game
 - [x] Document confirmed behavior
+- [x] Validate mod functionality on Minecraft 26.4 singleplayer
+- [x] Validate mod functionality on Minecraft 26.4 dedicated server

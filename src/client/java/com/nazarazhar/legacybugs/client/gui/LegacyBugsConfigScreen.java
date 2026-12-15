@@ -198,13 +198,8 @@ public final class LegacyBugsConfigScreen extends Screen {
 	}
 
 	@Override
-	public void extractBackground(
-			GuiGraphicsExtractor graphics,
-			int mouseX,
-			int mouseY,
-			float delta
-	) {
-		super.extractBackground(graphics, mouseX, mouseY, delta);
+public void extractBackground(GuiGraphicsExtractor graphics) {
+    super.extractBackground(graphics);
 
 		int panelX = (this.width - PANEL_WIDTH) / 2;
 		int panelY = (this.height - PANEL_HEIGHT) / 2;
@@ -250,13 +245,8 @@ public final class LegacyBugsConfigScreen extends Screen {
 	}
 
 	@Override
-	public void extractRenderState(
-			GuiGraphicsExtractor graphics,
-			int mouseX,
-			int mouseY,
-			float delta
-	) {
-		super.extractRenderState(graphics, mouseX, mouseY, delta);
+public void extractRenderState(GuiGraphicsExtractor graphics) {
+    super.extractRenderState(graphics);
 
 		int panelX = (this.width - PANEL_WIDTH) / 2;
 		int panelY = (this.height - PANEL_HEIGHT) / 2;
