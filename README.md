@@ -1,5 +1,8 @@
 # Legacy Bugs
 
+[![Modrinth](https://img.shields.io/badge/Modrinth-Download-1bd96a?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/mod/legacy-bugs)
+[![CurseForge](https://img.shields.io/badge/CurseForge-Download-f16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/mc-mods/legacy-bugs)
+
 **Legacy Bugs** is a research-based Fabric mod that restores selected historical Minecraft bugs as accurately as possible.
 
 Rather than simply imitating old glitches, each bug is researched from its original snapshot behavior, documented, tested, and carefully reimplemented for modern Minecraft.
